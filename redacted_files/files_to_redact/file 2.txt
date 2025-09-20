@@ -1,0 +1,3 @@
+Name,Email
+Alice,<EMAIL_ADDRESS>
+Bob,<EMAIL_ADDRESS>
